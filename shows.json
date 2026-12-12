@@ -40,5 +40,19 @@
   "bytes": 22313901,
   "secs": 1394,
   "pub": "Sun, 06 Dec 2026 17:28:20 -0500"
+ },
+ {
+  "title": "Static on the Pier, ep. 4: Static on the Pier",
+  "file": "shows/show-static-on-the-pier-20261211.mp3",
+  "date": "Dec 11, 2026",
+  "kind": "show",
+  "bpm": 0,
+  "root": "",
+  "scale": "talk",
+  "length": "21:08",
+  "notes": "Episode four of Static on the Pier, where Amy reports a calm, slightly uncanny night in Port Gulf Hollow, from the new walk-in Futuro and a glowing fish under the pier to Goatman sightings and a deep dive into shaders. It ends with a small thought about stars that drift while the sky keeps moving.",
+  "bytes": 20292525,
+  "secs": 1268,
+  "pub": "Fri, 11 Dec 2026 19:36:50 -0500"
  }
 ]
